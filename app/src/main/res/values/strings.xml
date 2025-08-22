@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AppFormss</string>
+    <string-array name="opciones_spinner">
+        <item>-- Selecciona una categoría --</item>
+        <item>Electrónica</item>
+        <item>Ropa</item>
+        <item>Deportes</item>
+    </string-array>
+</resources>
